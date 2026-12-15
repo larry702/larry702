@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Larry 👋
 
-<!--
-**larry702/larry702** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+After many years in IT, from mainframes to cloud, I now build practical
+tools for Home Assistant, infrastructure monitoring and system reliability.
 
-Here are some ideas to get you started:
+### What you'll find here
+- Home Assistant projects and automations
+- Tested configurations you can reuse
+- Technical documentation
+- Lessons learned, including what didn't work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured projects
+- **[Centralized Floodlight Control](https://github.com/larry702/centralized_floodlight_control)**: one Home Assistant controller for my toolshed floodlights, so automations don't fight each other or switch the lights off too early
+
+  <img src="https://github.com/larry702/centralized_floodlight_control/blob/main/dashboard/toolshed_floodlight_section.png?raw=true" alt="Toolshed floodlight dashboard" width="400">
+
+### Get in touch
+Feedback, suggestions and contributions are welcome. Please open an
+issue on the relevant project.
+   
+   
+   
+   
