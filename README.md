@@ -1,7 +1,6 @@
 ## Hi, I'm Larry 👋
 
-After many years in IT, from mainframes to cloud, I now build practical
-tools for [Home Assistant](https://www.home-assistant.io/), infrastructure monitoring and system reliability.
+I build practical tools for [Home Assistant](https://www.home-assistant.io/), infrastructure monitoring and system reliability. My house is the test lab, and I apply the same habits I learned in IT: test it, document it and plan for when it breaks.
 
 ### What you'll find here
 - Home Assistant projects and automations
