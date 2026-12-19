@@ -8,6 +8,7 @@ I build practical tools for [Home Assistant](https://www.home-assistant.io/), in
 - Infrastructure monitoring, backup and recovery solutions
 - Tested configurations you can reuse
 - Technical documentation
+- Practical engineering procedures
 - Lessons learned, including what didn't work
 
 ### Featured projects
@@ -18,20 +19,7 @@ Home Assistant monitors my smart home. But what monitors Home Assistant when Hom
 
 This project provides independent infrastructure monitoring, including service availability checks, database monitoring, scheduled heartbeat verification and automatic failure and recovery notifications.
 
-<table>
-  <tr>
-    <td align="center"><b>All Systems Operational</b></td>
-    <td align="center"><b>Partial Degradation</b></td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_operational.png?raw=true" alt="Uptime Kuma operational status" width="400">
-    </td>
-    <td>
-      <img src="https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_degraded.png?raw=true" alt="Uptime Kuma degraded status" width="400">
-    </td>
-  </tr>
-</table>
+\<table>   \<tr>     \<td align="center">\<b>All Systems Operational\</b>\</td>     \<td align="center">\<b>Partial Degradation\</b>\</td>   \</tr>   \<tr>     \<td>       \<img src="[https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_operational.png?raw=true](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_operational.png?raw=true)" alt="Uptime Kuma operational status" width="400">     \</td>     \<td>       \<img src="[https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_degraded.png?raw=true](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_degraded.png?raw=true)" alt="Uptime Kuma degraded status" width="400">     \</td>   \</tr> \</table>
 
 The repository includes:
 
@@ -51,7 +39,7 @@ This project demonstrates how to maintain local backups of GitHub repositories u
 
 Automated daily backups, controlled retention, non-destructive recovery and Uptime Kuma monitoring provide a practical approach to protecting your work.
 
-<img src="https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/images/uptime_kuma_status_page.png?raw=true" alt="Uptime Kuma status page including GitHub repository backup monitoring" width="600">
+\<img src="[https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/images/uptime_kuma_status_page.png?raw=true](https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/images/uptime_kuma_status_page.png?raw=true)" alt="Uptime Kuma status page including GitHub repository backup monitoring" width="600">
 
 The repository includes:
 
@@ -66,11 +54,33 @@ The repository includes:
 
 ---
 
+#### [GitHub Pre-Publication Privacy Audit Procedure](https://github.com/larry702/GitHub-Pre-Publication-Privacy-Audit-Procedure)
+
+Before making a GitHub repository public, how can you establish reasonable confidence that it does not contain information you intended to keep private?
+
+This project documents a real engineering investigation, including an unsuccessful initial approach, successful reuse of existing software, practical privacy checks and the investigation of unexpected results.
+
+Rather than introducing additional software or paid services, the investigation reused the existing Gickup backup infrastructure to examine repository integrity, commit history and potential privacy concerns.
+
+The repository includes:
+
+- A reusable pre-publication privacy audit procedure
+- Repository integrity and historical privacy checks
+- Original commands and recorded results
+- Publication acceptance criteria and known limitations
+- Practical engineering decisions and lessons learned
+
+The project emphasises practical experience, resourcefulness, persistence and experimentation. Technical knowledge provides a foundation, but it is through applying that knowledge, investigating failures and testing assumptions that engineering experience develops.
+
+[Read the privacy audit procedure](https://github.com/larry702/GitHub-Pre-Publication-Privacy-Audit-Procedure/blob/main/documentation/GitHub_Pre_Publication_Privacy_Audit_Procedure.md)
+
+---
+
 #### [Centralized Floodlight Control](https://github.com/larry702/centralized_floodlight_control)
 
 One Home Assistant controller for my toolshed floodlights, so automations don't fight each other or switch the lights off too early.
 
-<img src="https://github.com/larry702/centralized_floodlight_control/blob/main/dashboard/toolshed_floodlight_section.png?raw=true" alt="Toolshed floodlight dashboard" width="400">
+\<img src="[https://github.com/larry702/centralized_floodlight_control/blob/main/dashboard/toolshed_floodlight_section.png?raw=true](https://github.com/larry702/centralized_floodlight_control/blob/main/dashboard/toolshed_floodlight_section.png?raw=true)" alt="Toolshed floodlight dashboard" width="400">
 
 ### Get in touch
 
