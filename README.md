@@ -19,7 +19,20 @@ Home Assistant monitors my smart home. But what monitors Home Assistant when Hom
 
 This project provides independent infrastructure monitoring, including service availability checks, database monitoring, scheduled heartbeat verification and automatic failure and recovery notifications.
 
-\<table>   \<tr>     \<td align="center">\<b>All Systems Operational\</b>\</td>     \<td align="center">\<b>Partial Degradation\</b>\</td>   \</tr>   \<tr>     \<td>       \<img src="[https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_operational.png?raw=true](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_operational.png?raw=true)" alt="Uptime Kuma operational status" width="400">     \</td>     \<td>       \<img src="[https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_degraded.png?raw=true](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_degraded.png?raw=true)" alt="Uptime Kuma degraded status" width="400">     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <td align="center"><b>All Systems Operational</b></td>
+    <td align="center"><b>Partial Degradation</b></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_operational.png?raw=true" alt="Uptime Kuma operational status" width="400">
+    </td>
+    <td>
+      <img src="https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_degraded.png?raw=true" alt="Uptime Kuma degraded status" width="400">
+    </td>
+  </tr>
+</table>
 
 The repository includes:
 
@@ -39,7 +52,7 @@ This project demonstrates how to maintain local backups of GitHub repositories u
 
 Automated daily backups, controlled retention, non-destructive recovery and Uptime Kuma monitoring provide a practical approach to protecting your work.
 
-\<img src="[https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/images/uptime_kuma_status_page.png?raw=true](https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/images/uptime_kuma_status_page.png?raw=true)" alt="Uptime Kuma status page including GitHub repository backup monitoring" width="600">
+<img src="https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/images/uptime_kuma_status_page.png?raw=true" alt="Uptime Kuma status page including GitHub repository backup monitoring" width="600">
 
 The repository includes:
 
@@ -80,7 +93,7 @@ The project emphasises practical experience, resourcefulness, persistence and ex
 
 One Home Assistant controller for my toolshed floodlights, so automations don't fight each other or switch the lights off too early.
 
-\<img src="[https://github.com/larry702/centralized_floodlight_control/blob/main/dashboard/toolshed_floodlight_section.png?raw=true](https://github.com/larry702/centralized_floodlight_control/blob/main/dashboard/toolshed_floodlight_section.png?raw=true)" alt="Toolshed floodlight dashboard" width="400">
+<img src="https://github.com/larry702/centralized_floodlight_control/blob/main/dashboard/toolshed_floodlight_section.png?raw=true" alt="Toolshed floodlight dashboard" width="400">
 
 ### Get in touch
 
