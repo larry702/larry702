@@ -5,6 +5,7 @@ I build practical tools for [Home Assistant](https://www.home-assistant.io/), in
 ### What you'll find here
 
 - Home Assistant projects and automations
+- Smart home hardware integration and audio automation
 - Infrastructure monitoring, backup and recovery solutions
 - Tested configurations you can reuse
 - Technical documentation
@@ -12,6 +13,39 @@ I build practical tools for [Home Assistant](https://www.home-assistant.io/), in
 - Lessons learned, including what didn't work
 
 ### Featured projects
+
+#### [Home Assistant Connect AUX-2 — Speaker Integration and Audio Automation](https://github.com/larry702/Home-Assistant-AUX2-Audio)
+
+How can you connect ordinary powered desktop speakers to Home Assistant and use them to play sounds automatically throughout your home?
+
+This project demonstrates how to connect Creative Pebble V3 speakers to a Home Assistant Connect AUX-2 using a standard 3.5 mm stereo audio cable, with Music Assistant providing audio playback.
+
+The AUX-2 receives network connectivity and power through a Power over Ethernet (PoE) switch, while the speakers use a separate USB power supply.
+
+<img src="https://github.com/larry702/Home-Assistant-AUX2-Audio/blob/main/images/aux2_hardware_connections.png?raw=true" alt="Home Assistant Connect AUX-2 speaker connections" width="500">
+
+The project demonstrates two practical applications: traditional hourly and half-hourly clock chimes and audible doorbell notifications.
+
+A dedicated Home Assistant dashboard provides independent controls for each application, shared operating hours, adjustable volume, manual audio testing and a master switch for immediate silence.
+
+<img src="https://github.com/larry702/Home-Assistant-AUX2-Audio/blob/main/images/office_speaker_dashboard.png?raw=true" alt="Home Assistant office speaker dashboard controls" width="350">
+
+The repository includes:
+
+- Hardware connection and system architecture diagrams
+- Home Assistant Connect AUX-2 and Music Assistant configuration guidance
+- Local audio file organisation and playback examples
+- Reusable Home Assistant YAML configurations
+- Independent clock and doorbell controls
+- Doorbell playback priority over clock chimes
+- A reusable speaker dashboard
+- An 18-page illustrated Installation and User Guide
+
+The design provides a foundation for future applications, including spoken announcements, household reminders and additional speakers in other rooms.
+
+[Read the illustrated Installation and User Guide (PDF)](https://github.com/larry702/Home-Assistant-AUX2-Audio/blob/main/documentation/Home_Assistant_AUX2_User_Manual_P04.pdf)
+
+---
 
 #### [Uptime Kuma — Independent Infrastructure Monitoring](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring)
 
