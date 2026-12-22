@@ -47,6 +47,34 @@ The design provides a foundation for future applications, including spoken annou
 
 ---
 
+#### [Pollen Watch — Environmental Pollen and Allergy Monitoring](https://github.com/larry702/Pollen-Watch)
+
+How can Home Assistant turn raw pollen data into meaningful information that helps household members plan their outdoor activities?
+
+Pollen Watch combines pollen data from Kleenex Pollen Radar with local temperature readings to provide a dynamic, colour-coded Home Assistant dashboard.
+
+A significant part of the development involved researching National Allergy Bureau (NAB) pollen classification thresholds. Rather than applying a single numerical scale, the project uses category-specific thresholds for tree, grass and weed pollen.
+
+<img src="https://github.com/larry702/Pollen-Watch/blob/main/images/pollen_watch.png?raw=true" alt="Pollen Watch — Home Assistant pollen monitoring dashboard" width="400">
+
+The dashboard dynamically displays the dominant pollen category and distinguishes between low pollen levels, no detected pollen and potential winter dormancy.
+
+The repository includes:
+
+- Research-based NAB-style pollen classification thresholds
+- A reusable Home Assistant YAML package
+- A dynamic Lovelace dashboard card
+- Temperature-based winter dormancy logic
+- Individual pollen sensor availability checking
+- Historical CSV data logging
+- Documented engineering decisions and development history
+
+The project demonstrates how environmental data can be transformed into practical household information through research, data interpretation and thoughtful dashboard design.
+
+[Explore Pollen Watch — Project Documentation](https://github.com/larry702/Pollen-Watch#readme)
+
+---
+
 #### [Uptime Kuma — Independent Infrastructure Monitoring](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring)
 
 Home Assistant monitors my smart home. But what monitors Home Assistant when Home Assistant itself stops working?
