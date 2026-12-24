@@ -5,9 +5,9 @@ I build practical tools for [Home Assistant](https://www.home-assistant.io/), in
 My focus is on building solutions that are maintainable, independently verifiable and recoverable when things go wrong. Where possible, I use existing hardware and freely available software.
 <table>
   <tr>
-    <td align="center" width="33%"><b>AUX-2 Speaker Automation</b></td>
-    <td align="center" width="33%"><b>Pollen Watch</b></td>
-    <td align="center" width="33%"><b>Infrastructure Monitoring</b></td>
+    <td align="center" width="340"><b>AUX-2 Speaker Automation</b></td>
+    <td align="center" width="340"><b>Pollen Watch</b></td>
+    <td align="center" width="340"><b>Infrastructure Monitoring</b></td>
   </tr>
   <tr>
     <td align="center" valign="middle">
