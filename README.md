@@ -3,6 +3,7 @@
 I build practical tools for [Home Assistant](https://www.home-assistant.io/), infrastructure monitoring and system reliability. My house is the test lab, and I apply the same habits I learned in IT: test it, document it and plan for when it breaks.
 
 My focus is on building solutions that are maintainable, independently verifiable and recoverable when things go wrong. Where possible, I use existing hardware and freely available software.
+
 <table>
   <tr>
     <td align="center" width="340"><b>AUX-2 Speaker Automation</b></td>
@@ -26,7 +27,7 @@ My focus is on building solutions that are maintainable, independently verifiabl
 
 | Project | What it does | Documentation |
 |---|---|---|
-| **[Connect AUX-2 Speaker Integration](https://github.com/larry702/Home-Assistant-AUX2-Audio)** | Plays clock chimes and doorbell sounds through ordinary powered desktop speakers, controlled from one dashboard | [User guide (PDF)](https://github.com/larry702/Home-Assistant-AUX2-Audio/blob/main/documentation/Home_Assistant_AUX2_User_Manual_P04.pdf) |
+| **[AUX-2 Speaker Automation](https://github.com/larry702/Home-Assistant-AUX2-Audio)** | Plays clock chimes and doorbell sounds through ordinary powered desktop speakers, controlled from one dashboard | [User guide (PDF)](https://github.com/larry702/Home-Assistant-AUX2-Audio/blob/main/documentation/Home_Assistant_AUX2_User_Manual_P04.pdf) |
 | **[Pollen Watch](https://github.com/larry702/Pollen-Watch)** | Turns raw pollen data into a colour-coded dashboard, with separate thresholds for tree, grass and weed pollen | [Project README](https://github.com/larry702/Pollen-Watch#readme) |
 | **[Centralized Floodlight Control](https://github.com/larry702/centralized_floodlight_control)** | Runs my toolshed floodlights from one controller, so automations don't fight each other or switch the lights off too early | [Project README](https://github.com/larry702/centralized_floodlight_control#readme) |
 
@@ -42,10 +43,10 @@ My focus is on building solutions that are maintainable, independently verifiabl
 
 Short write-ups about problems I've investigated on my home network, including the tests, the fixes and the wrong turns.
 
-| Latest write-ups | What happened |
-|---|---|
-| [Automating Z-Wave controller backups without relying on the internal scheduler](https://github.com/larry702/homelab-notes/blob/main/lessons-learned/zwave-js-ui-automated-nvm-backup.md) | A missing scheduled NVM backup led to a centrally managed and independently verified backup process |
-| [The hourly CPU bursts on my Omada switches weren't hourly](https://github.com/larry702/homelab-notes/blob/main/lessons-learned/omada-snmp-cpu-spikes.md) | SNMP polling spiked the CPU every minute, and the graph made it look like once an hour |
+| Date | Latest write-ups | What happened |
+|---|---|---|
+| 2026-12-23 | [Automating Z-Wave controller backups without relying on the internal scheduler](https://github.com/larry702/homelab-notes/blob/main/lessons-learned/zwave-js-ui-automated-nvm-backup.md) | A missing scheduled NVM backup led to a centrally managed and independently verified backup process |
+| 2026-12-22 | [The hourly CPU bursts on my Omada switches weren't hourly](https://github.com/larry702/homelab-notes/blob/main/lessons-learned/omada-snmp-cpu-spikes.md) | SNMP polling spiked the CPU every minute, and the graph made it look like once an hour |
 
 [See all write-ups](https://github.com/larry702/homelab-notes#readme)
 
