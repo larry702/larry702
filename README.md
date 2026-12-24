@@ -108,23 +108,18 @@ The repository includes:
 
 #### [Homelab Notes — Lessons Learned](https://github.com/larry702/homelab-notes)
 
-What do you do when your monitoring shows a problem that isn't quite real?
+What do you do when something on your network isn't behaving the way it should?
 
-This is a growing collection of short write-ups about problems I've investigated on my home network, including the wrong turns.
+This is a growing collection of short write-ups about problems I've investigated on my home network, including the tests, the fixes and the wrong turns.
 
-The first one began with Grafana showing my network switches hitting nearly 90% CPU about once an hour. The cause turned out to be the monitoring itself: SNMP polling was spiking the CPU every minute, and the graph made it look hourly. Slowing the polling down cut the average CPU on the switch I measured from about 17% to 9%.
+**Latest write-ups**
 
-<img src="https://github.com/larry702/homelab-notes/blob/main/lessons-learned/snmp-on-off-on.png?raw=true" alt="Switch CPU usage with SNMP polling on, off and on again" width="600">
+| Write-up | What happened |
+|---|---|
+| [Automating Z-Wave controller backups without relying on the internal scheduler](https://github.com/larry702/homelab-notes/tree/main/lessons-learned) | A missing scheduled NVM backup led to a centrally managed and independently verified backup process |
+| [The hourly CPU bursts on my Omada switches weren't hourly](https://github.com/larry702/homelab-notes/blob/main/lessons-learned/omada-snmp-cpu-spikes.md) | SNMP polling spiked the CPU every minute, and the graph made it look like once an hour |
 
-The write-up includes:
-
-- The tests that identified the cause, with measured results
-- Why the graph showed a pattern that wasn't there
-- The fix, and what else had to change because of it
-- Ideas that turned out to be wrong
-- Lessons for anyone using Prometheus, SNMP and Grafana
-
-[Read the write-up](https://github.com/larry702/homelab-notes/blob/main/lessons-learned/omada-snmp-cpu-spikes.md)
+[See all write-ups](https://github.com/larry702/homelab-notes#readme)
 
 ---
 
