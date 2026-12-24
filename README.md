@@ -116,7 +116,7 @@ This is a growing collection of short write-ups about problems I've investigated
 
 | Write-up | What happened |
 |---|---|
-| [Automating Z-Wave controller backups without relying on the internal scheduler](https://github.com/larry702/homelab-notes/tree/main/lessons-learned) | A missing scheduled NVM backup led to a centrally managed and independently verified backup process |
+| [Automating Z-Wave controller backups without relying on the internal scheduler](https://github.com/larry702/homelab-notes/blob/main/lessons-learned/zwave-js-ui-automated-nvm-backup.md) | A missing scheduled NVM backup led to a centrally managed and independently verified backup process |
 | [The hourly CPU bursts on my Omada switches weren't hourly](https://github.com/larry702/homelab-notes/blob/main/lessons-learned/omada-snmp-cpu-spikes.md) | SNMP polling spiked the CPU every minute, and the graph made it look like once an hour |
 
 [See all write-ups](https://github.com/larry702/homelab-notes#readme)
