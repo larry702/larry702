@@ -2,11 +2,12 @@
 
 I build practical tools for [Home Assistant](https://www.home-assistant.io/), infrastructure monitoring and system reliability. My house is the test lab, and I apply the same habits I learned in IT: test it, document it and plan for when it breaks.
 
+My focus is on building solutions that are maintainable, independently verifiable and recoverable when things go wrong. Where possible, I use existing hardware and freely available software.
 <table>
   <tr>
-    <td align="center" width="33%"><b>Speaker automation</b></td>
-    <td align="center" width="33%"><b>Pollen monitoring</b></td>
-    <td align="center" width="33%"><b>Infrastructure status</b></td>
+    <td align="center" width="33%"><b>AUX-2 Speaker Automation</b></td>
+    <td align="center" width="33%"><b>Pollen Watch</b></td>
+    <td align="center" width="33%"><b>Infrastructure Monitoring</b></td>
   </tr>
   <tr>
     <td align="center" valign="middle">
@@ -25,7 +26,7 @@ I build practical tools for [Home Assistant](https://www.home-assistant.io/), in
 
 | Project | What it does | Documentation |
 |---|---|---|
-| **[Connect AUX-2 Speaker Integration](https://github.com/larry702/Home-Assistant-AUX2-Audio)** | Plays clock chimes and doorbell sounds through ordinary powered desktop speakers, controlled from one dashboard | [18-page guide (PDF)](https://github.com/larry702/Home-Assistant-AUX2-Audio/blob/main/documentation/Home_Assistant_AUX2_User_Manual_P04.pdf) |
+| **[Connect AUX-2 Speaker Integration](https://github.com/larry702/Home-Assistant-AUX2-Audio)** | Plays clock chimes and doorbell sounds through ordinary powered desktop speakers, controlled from one dashboard | [User guide (PDF)](https://github.com/larry702/Home-Assistant-AUX2-Audio/blob/main/documentation/Home_Assistant_AUX2_User_Manual_P04.pdf) |
 | **[Pollen Watch](https://github.com/larry702/Pollen-Watch)** | Turns raw pollen data into a colour-coded dashboard, with separate thresholds for tree, grass and weed pollen | [Project README](https://github.com/larry702/Pollen-Watch#readme) |
 | **[Centralized Floodlight Control](https://github.com/larry702/centralized_floodlight_control)** | Runs my toolshed floodlights from one controller, so automations don't fight each other or switch the lights off too early | [Project README](https://github.com/larry702/centralized_floodlight_control#readme) |
 
@@ -33,8 +34,8 @@ I build practical tools for [Home Assistant](https://www.home-assistant.io/), in
 
 | Project | What it does | Documentation |
 |---|---|---|
-| **[Uptime Kuma Infrastructure Monitoring](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring)** | Watches Home Assistant and other services independently, with automatic failure and recovery notifications | [Project README and 31-page manual](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring#readme) |
-| **[GitHub Backup with Gickup](https://github.com/larry702/GitHub-Backup-with-Gickup)** | Backs up GitHub repositories every day to a Synology NAS using Docker, with tested recovery | [24-page guide (PDF)](https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/documentation/Gickup_Installation_User_Guide_P01.pdf) |
+| **[Uptime Kuma Infrastructure Monitoring](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring)** | Watches Home Assistant and other services independently, with automatic failure and recovery notifications | [README and technical manual](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring#readme) |
+| **[GitHub Backup with Gickup](https://github.com/larry702/GitHub-Backup-with-Gickup)** | Backs up GitHub repositories every day to a Synology NAS using Docker, with tested recovery | [Installation guide (PDF)](https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/documentation/Gickup_Installation_User_Guide_P01.pdf) |
 | **[Pre-Publication Privacy Audit](https://github.com/larry702/GitHub-Pre-Publication-Privacy-Audit-Procedure)** | Checks a repository and its commit history for private information before it goes public | [Audit procedure](https://github.com/larry702/GitHub-Pre-Publication-Privacy-Audit-Procedure/blob/main/documentation/GitHub_Pre_Publication_Privacy_Audit_Procedure.md) |
 
 ### 📚 Homelab Notes
