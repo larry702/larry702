@@ -43,18 +43,18 @@ My focus is on building solutions that are maintainable, independently verifiabl
 
 | Project | What it does | Documentation |
 |---|---|---|
-| **[AUX-2 Speaker Automation](https://github.com/larry702/Home-Assistant-AUX2-Audio)** | Plays clock chimes and doorbell sounds through ordinary powered desktop speakers, controlled from one dashboard | [User guide (PDF)](https://github.com/larry702/Home-Assistant-AUX2-Audio/blob/main/documentation/Home_Assistant_AUX2_User_Manual_P04.pdf) |
-| **[Pollen Watch](https://github.com/larry702/Pollen-Watch)** | Turns raw pollen data into a colour-coded dashboard, with separate thresholds for tree, grass and weed pollen | [Project README](https://github.com/larry702/Pollen-Watch#readme) |
-| **[Battery Shopping List](https://github.com/larry702/ha-battery-shopping-list)** | Shows which batteries to buy, and how many, when levels fall below a threshold I choose | [Project README](https://github.com/larry702/ha-battery-shopping-list#readme) |
-| **[Centralized Floodlight Control](https://github.com/larry702/centralized_floodlight_control)** | Runs my toolshed floodlights from one controller, so automations don't fight each other or switch the lights off too early | [Project README](https://github.com/larry702/centralized_floodlight_control#readme) |
+| **[AUX-2 Speaker Automation](https://github.com/larry702/Home-Assistant-AUX2-Audio)** | Plays clock chimes and doorbell sounds through ordinary powered desktop speakers, controlled from one dashboard. | [User guide (PDF)](https://github.com/larry702/Home-Assistant-AUX2-Audio/blob/main/documentation/Home_Assistant_AUX2_User_Manual_P04.pdf) |
+| **[Pollen Watch](https://github.com/larry702/Pollen-Watch)** | Turns raw pollen data into a colour-coded dashboard, with separate thresholds for tree, grass and weed pollen. | [Project README](https://github.com/larry702/Pollen-Watch#readme) |
+| **[Battery Shopping List](https://github.com/larry702/ha-battery-shopping-list)** | Shows which batteries to buy, and how many, when levels fall below a threshold I choose. | [Project README](https://github.com/larry702/ha-battery-shopping-list#readme) |
+| **[Centralized Floodlight Control](https://github.com/larry702/centralized_floodlight_control)** | Runs my toolshed floodlights from one controller, so automations don't fight each other or switch the lights off too early. | [Project README](https://github.com/larry702/centralized_floodlight_control#readme) |
 
 ### 🛡️ Monitoring, backup and privacy
 
 | Project | What it does | Documentation |
 |---|---|---|
-| **[Uptime Kuma Infrastructure Monitoring](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring)** | Watches Home Assistant and other services independently, with automatic failure and recovery notifications | [README and technical manual](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring#readme) |
-| **[GitHub Backup with Gickup](https://github.com/larry702/GitHub-Backup-with-Gickup)** | Backs up GitHub repositories every day to a Synology NAS using Docker, with tested recovery | [Installation guide (PDF)](https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/documentation/Gickup_Installation_User_Guide_P01.pdf) |
-| **[Pre-Publication Privacy Audit](https://github.com/larry702/GitHub-Pre-Publication-Privacy-Audit-Procedure)** | Checks a repository and its commit history for private information before it goes public | [Audit procedure](https://github.com/larry702/GitHub-Pre-Publication-Privacy-Audit-Procedure/blob/main/documentation/GitHub_Pre_Publication_Privacy_Audit_Procedure.md) |
+| **[Uptime Kuma Infrastructure Monitoring](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring)** | Watches Home Assistant and other services independently, with automatic failure and recovery notifications. | [README and technical manual](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring#readme) |
+| **[GitHub Backup with Gickup](https://github.com/larry702/GitHub-Backup-with-Gickup)** | Backs up GitHub repositories every day to a Synology NAS using Docker, with tested recovery. | [Installation guide (PDF)](https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/documentation/Gickup_Installation_User_Guide_P01.pdf) |
+| **[Pre-Publication Privacy Audit](https://github.com/larry702/GitHub-Pre-Publication-Privacy-Audit-Procedure)** | Checks a repository and its commit history for private information before it goes public. | [Audit procedure](https://github.com/larry702/GitHub-Pre-Publication-Privacy-Audit-Procedure/blob/main/documentation/GitHub_Pre_Publication_Privacy_Audit_Procedure.md) |
 
 ### 📚 Homelab Notes
 
@@ -62,7 +62,7 @@ Short write-ups about problems I've investigated on my home network, including t
 
 | Date | Latest write-ups | What happened |
 |---|---|---|
-| 2026-12-23 | [Automating Z-Wave controller backups without relying on the internal scheduler](https://github.com/larry702/homelab-notes/blob/main/lessons-learned/zwave-js-ui-automated-nvm-backup.md) | A missing scheduled NVM backup led to a centrally managed and independently verified backup process |
+| 2026-12-23 | [Automating Z-Wave controller backups without relying on the internal scheduler](https://github.com/larry702/homelab-notes/blob/main/lessons-learned/zwave-js-ui-automated-nvm-backup.md) | A missing scheduled NVM backup led to a centrally managed and independently verified backup process. |
 | 2026-12-22 | [The hourly CPU bursts on my Omada switches weren't hourly](https://github.com/larry702/homelab-notes/blob/main/lessons-learned/omada-snmp-cpu-spikes.md) | SNMP polling spiked the CPU every minute, and the graph made it look like once an hour |
 
 [See all write-ups](https://github.com/larry702/homelab-notes#readme)
