@@ -21,6 +21,22 @@ My focus is on building solutions that are maintainable, independently verifiabl
       <a href="https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring"><img src="https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring/blob/main/images/status_page_operational.png?raw=true" alt="Uptime Kuma status page showing all systems operational" width="260"></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="340"><b>Battery Shopping List</b></td>
+    <td align="center" width="340"><b>Floodlight Control</b></td>
+    <td align="center" width="340"><b>GitHub Backup</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/larry702/ha-battery-shopping-list"><img src="https://github.com/larry702/ha-battery-shopping-list/blob/main/images/battery_shopping_list.png?raw=true" alt="Battery shopping list showing what to buy now and soon" width="220"></a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/larry702/centralized_floodlight_control"><img src="https://github.com/larry702/centralized_floodlight_control/blob/main/dashboard/toolshed_floodlight_section.png?raw=true" alt="Tool shed floodlight controls in Home Assistant" width="220"></a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/larry702/GitHub-Backup-with-Gickup"><img src="https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/images/github_backup_flow.png?raw=true" alt="GitHub repositories backed up daily by Gickup to a Synology NAS" width="220"></a>
+    </td>
+  </tr>
 </table>
 
 ### 🏠 Home Assistant
@@ -29,6 +45,7 @@ My focus is on building solutions that are maintainable, independently verifiabl
 |---|---|---|
 | **[AUX-2 Speaker Automation](https://github.com/larry702/Home-Assistant-AUX2-Audio)** | Plays clock chimes and doorbell sounds through ordinary powered desktop speakers, controlled from one dashboard | [User guide (PDF)](https://github.com/larry702/Home-Assistant-AUX2-Audio/blob/main/documentation/Home_Assistant_AUX2_User_Manual_P04.pdf) |
 | **[Pollen Watch](https://github.com/larry702/Pollen-Watch)** | Turns raw pollen data into a colour-coded dashboard, with separate thresholds for tree, grass and weed pollen | [Project README](https://github.com/larry702/Pollen-Watch#readme) |
+| **[Battery Shopping List](https://github.com/larry702/ha-battery-shopping-list)** | Shows which batteries to buy, and how many, when levels fall below a threshold I choose | [Project README](https://github.com/larry702/ha-battery-shopping-list#readme) |
 | **[Centralized Floodlight Control](https://github.com/larry702/centralized_floodlight_control)** | Runs my toolshed floodlights from one controller, so automations don't fight each other or switch the lights off too early | [Project README](https://github.com/larry702/centralized_floodlight_control#readme) |
 
 ### 🛡️ Monitoring, backup and privacy
