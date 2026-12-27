@@ -38,11 +38,15 @@ My focus is on building solutions that are maintainable, independently verifiabl
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="3"><b>Z-Wave JS UI on Synology</b></td>
+    <td align="center" width="340"><b>Z-Wave JS UI on Synology</b></td>
+    <td align="center" colspan="2"><b>Hub 5 Black Box</b></td>
   </tr>
   <tr>
-    <td align="center" valign="middle" colspan="3">
+    <td align="center" valign="middle">
       <a href="https://github.com/larry702/Z-Wave-JS-UI-on-Synology"><img src="https://github.com/larry702/Z-Wave-JS-UI-on-Synology/blob/main/images/zwave_js_ui_synology_architecture.png?raw=true" alt="Z-Wave radio on an AUX-2, served by Z-Wave JS UI in Docker on a Synology NAS" width="220"></a>
+    </td>
+    <td align="center" valign="middle" colspan="2">
+      <a href="https://github.com/larry702/hub5-black-box"><img src="https://github.com/larry702/hub5-black-box/blob/main/images/history-bad-day.png?raw=true" alt="Hub 5 Black Box grid of 14 days of broadband events, with one bad day in red" width="480"></a>
     </td>
   </tr>
 </table>
@@ -62,6 +66,7 @@ My focus is on building solutions that are maintainable, independently verifiabl
 | Project | What it does | Documentation |
 |---|---|---|
 | **[Uptime Kuma Infrastructure Monitoring](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring)** | Watches Home Assistant and other services independently, with automatic failure and recovery notifications. | [README and technical manual](https://github.com/larry702/Uptime-Kuma-Infrastructure-Monitoring#readme) |
+| **[Hub 5 Black Box](https://github.com/larry702/hub5-black-box)** | Keeps a permanent copy of the Virgin Media Hub 5's event log in Home Assistant, with a 14-day grid that shows the good and bad days. Unofficial hobby project. | [Project README](https://github.com/larry702/hub5-black-box#readme) |
 | **[GitHub Backup with Gickup](https://github.com/larry702/GitHub-Backup-with-Gickup)** | Backs up GitHub repositories every day to a Synology NAS using Docker, with tested recovery. | [Installation guide (PDF)](https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/documentation/Gickup_Installation_User_Guide_P01.pdf) |
 | **[Pre-Publication Privacy Audit](https://github.com/larry702/GitHub-Pre-Publication-Privacy-Audit-Procedure)** | Checks a repository and its commit history for private information before it goes public. | [Audit procedure](https://github.com/larry702/GitHub-Pre-Publication-Privacy-Audit-Procedure/blob/main/documentation/GitHub_Pre_Publication_Privacy_Audit_Procedure.md) |
 
