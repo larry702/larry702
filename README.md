@@ -37,6 +37,14 @@ My focus is on building solutions that are maintainable, independently verifiabl
       <a href="https://github.com/larry702/GitHub-Backup-with-Gickup"><img src="https://github.com/larry702/GitHub-Backup-with-Gickup/blob/main/images/github_backup_flow.png?raw=true" alt="GitHub repositories backed up daily by Gickup to a Synology NAS" width="220"></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="3"><b>Z-Wave JS UI on Synology</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" colspan="3">
+      <a href="https://github.com/larry702/Z-Wave-JS-UI-on-Synology"><img src="https://github.com/larry702/Z-Wave-JS-UI-on-Synology/blob/main/images/zwave_js_ui_synology_architecture.png?raw=true" alt="Z-Wave radio on an AUX-2, served by Z-Wave JS UI in Docker on a Synology NAS" width="220"></a>
+    </td>
+  </tr>
 </table>
 
 ### 🏠 Home Assistant
@@ -47,6 +55,7 @@ My focus is on building solutions that are maintainable, independently verifiabl
 | **[Pollen Watch](https://github.com/larry702/Pollen-Watch)** | Turns raw pollen data into a colour-coded dashboard, with separate thresholds for tree, grass and weed pollen. | [Project README](https://github.com/larry702/Pollen-Watch#readme) |
 | **[Battery Shopping List](https://github.com/larry702/ha-battery-shopping-list)** | Shows which batteries to buy, and how many, when levels fall below a threshold I choose. | [Project README](https://github.com/larry702/ha-battery-shopping-list#readme) |
 | **[Centralized Floodlight Control](https://github.com/larry702/centralized_floodlight_control)** | Runs my toolshed floodlights from one controller, so automations don't fight each other or switch the lights off too early. | [Project README](https://github.com/larry702/centralized_floodlight_control#readme) |
+| **[Z-Wave JS UI on Synology](https://github.com/larry702/Z-Wave-JS-UI-on-Synology)** | Runs an extra Z-Wave network for Home Assistant from a Synology NAS, to reach sensors the house walls block, with nightly verified backups and a restore I have tested. | [README](https://github.com/larry702/Z-Wave-JS-UI-on-Synology#readme) and [user guide](https://github.com/larry702/Z-Wave-JS-UI-on-Synology/blob/main/documentation/Z-Wave_JS_UI_Backup_User_Guide.md) |
 
 ### 🛡️ Monitoring, backup and privacy
 
