@@ -49,6 +49,14 @@ My focus is on building solutions that are maintainable, independently verifiabl
       <a href="https://github.com/larry702/hub5-black-box"><img src="https://github.com/larry702/hub5-black-box/blob/main/images/history-bad-day.png?raw=true" alt="Hub 5 Black Box grid of 14 days of broadband events, with one bad day in red" width="480"></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="3"><b>Automation Activity Monitor</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" colspan="3">
+      <a href="https://github.com/larry702/ha-automation-activity-monitor"><img src="https://github.com/larry702/ha-automation-activity-monitor/blob/main/docs/images/what-changed.png?raw=true" alt="Automation Activity Monitor showing which automations changed, with the evidence for each" width="480"></a>
+    </td>
+  </tr>
 </table>
 
 ### 🏠 Home Assistant
@@ -59,6 +67,7 @@ My focus is on building solutions that are maintainable, independently verifiabl
 | **[Pollen Watch](https://github.com/larry702/Pollen-Watch)** | Turns raw pollen data into a colour-coded dashboard, with separate thresholds for tree, grass and weed pollen. | [Project README](https://github.com/larry702/Pollen-Watch#readme) |
 | **[Battery Shopping List](https://github.com/larry702/ha-battery-shopping-list)** | Shows which batteries to buy, and how many, when levels fall below a threshold I choose. | [Project README](https://github.com/larry702/ha-battery-shopping-list#readme) |
 | **[Centralized Floodlight Control](https://github.com/larry702/centralized_floodlight_control)** | Runs my toolshed floodlights from one controller, so automations don't fight each other or switch the lights off too early. | [Project README](https://github.com/larry702/centralized_floodlight_control#readme) |
+| **[Automation Activity Monitor](https://github.com/larry702/ha-automation-activity-monitor)** | Shows which automations have changed how often they run, with the evidence behind each change, so I know which ones to look into. | [Project README](https://github.com/larry702/ha-automation-activity-monitor#readme) |
 | **[Z-Wave JS UI on Synology](https://github.com/larry702/Z-Wave-JS-UI-on-Synology)** | Runs an extra Z-Wave network for Home Assistant from a Synology NAS, to reach sensors the house walls block, with nightly verified backups and a restore I have tested. | [README](https://github.com/larry702/Z-Wave-JS-UI-on-Synology#readme) and [user guide](https://github.com/larry702/Z-Wave-JS-UI-on-Synology/blob/main/documentation/Z-Wave_JS_UI_Backup_User_Guide.md) |
 
 ### 🛡️ Monitoring, backup and privacy
